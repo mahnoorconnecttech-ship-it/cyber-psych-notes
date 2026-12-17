@@ -7,7 +7,7 @@ Welcome to my learning log! I am a Psychology student exploring the cybersecurit
 The biggest vulnerability in any system is usually the human. I am interested in social engineering, phishing psychology, and how human behavior impacts cyber defense.
 
 ## 📂 Notes & Analyses
-- [Phishing Psychology: Why People Click](phishing-analysis/01-phishing-psychology.md) — *The core psychological triggers used in phishing attacks*
+- [Phishing Psychology: Why People Click]— *The core psychological triggers used in phishing attacks*
 
 ## 🗺️ Learning Roadmap
 - [ ] Finish Linux basics & networking fundamentals
