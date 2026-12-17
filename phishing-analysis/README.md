@@ -1,9 +1,9 @@
-# Phishing Analysis
+# Phishing Analysis : 
 Notes and breakdowns of phishing psychology and real-world examples.
 
 # Phishing Psychology: Why People Click
 
-**Date:** [today]
+**Date:** 17-12-2026
 **Author:** Mahnoor
 
 ## The Core Idea
