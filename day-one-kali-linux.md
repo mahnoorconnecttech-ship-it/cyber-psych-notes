@@ -17,7 +17,7 @@
 ## What broke + what I learned
 - Typed `df - h` (with a space) → got "No such file or directory". Fixed by typing `df -h` (no space). **Lesson: command flags like `-h` stay attached.**
 - Typed `hostname ct 1` → got usage help. **Lesson: `hostname` alone displays the name; extra arguments change it.**
-- Tried `hostnamectl` → command not found (typo: `hostnamectl`? Actually I typed an extra 'l' / wrong spelling). 
+- Typed a misspelled host command → "Command not found". Lesson: Linux checks exact spelling; errors are harmless. 
 
 ## Fear Check
 - Ran my first read-only commands alone without the course instructor.
